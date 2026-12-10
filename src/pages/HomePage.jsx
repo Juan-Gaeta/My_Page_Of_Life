@@ -9,7 +9,7 @@ function HomePage() {
         <div className="hero-layout">
           <div className="intro">
             <p className="intro-label">Hola, soy</p>
-            <TypewriterText text="Sharlos" />
+            <TypewriterText text="Carlos" />
             <p className="intro-description">
               Estoy aprendiendo React mientras construyo mi pagina personal.
             </p>
