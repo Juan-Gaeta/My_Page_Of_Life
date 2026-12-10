@@ -2,23 +2,26 @@ import gamesLogo from '../../assets/logo_juegos.svg'
 import bloodborneImage from '../../assets/FC-Bloodborne.svg'
 import minecraftImage from '../../assets/FC-Minecraft.svg'
 import highOnLifeimage from '../../assets/FC-HighOnLife.svg'
+import gtaVIImage from '../../assets/FC-GTAVI.webp'
+import hkImage from '../../assets/FC-HK.webp'
+import zmmImage from '../../assets/FC-ZMM.webp'
 
 export const games = [
   {
-    slug: 'hollow-knight',
+    slug: 'hk',
     title: 'Hollow Knight',
     detail: 'Exploracion y misterio',
     accent: 'lilac',
-    image: gamesLogo,
+    image: hkImage,
     imageAlt: 'Ilustracion de Hollow Knight',
   },
   {
-    slug: 'the-legend-of-zelda',
-    title: 'The Legend of Zelda',
+    slug: 'zmm',
+    title: 'Zelda: Majora\'s Mask',
     detail: 'Aventuras que inspiran',
     accent: 'mint',
-    image: gamesLogo,
-    imageAlt: 'Ilustracion de The Legend of Zelda',
+    image: zmmImage,
+    imageAlt: 'Ilustracion de Zelda: Majora\'s Mask',
   },
   {
     slug: 'minecraft',
@@ -27,6 +30,14 @@ export const games = [
     accent: 'peach',
     image: gamesLogo,
     imageAlt: 'Ilustracion de Minecraft',
+  },
+  {
+    slug: 'gta-vi',
+    title: 'Grand Theft Auto VI',
+    detail: 'The game of the century',
+    accent: 'peach',
+    image: gtaVIImage,
+    imageAlt: 'General illustration of Grand Theft Auto VI',
   },
 ]
 
@@ -54,4 +65,31 @@ export const minecraftFeatured = {
   title: 'Minecraft',
   description: 'Uno de mis juegos favoritos y de la infancia tantos buenos momentos en un solo juego...',
   genre: 'Sandbox / Aventura',
+}
+
+export const gtaViCardFeatured = {
+  slug: 'gta-vi',
+  image: gtaVIImage,
+  imageAlt: 'Grand Theft Auto VI artwork',
+  title: 'Grand Theft Auto VI',
+  description: 'The game of the century',
+  genre: 'Action / Adventure',
+}
+
+export const hkCardFeatured = {
+  slug: 'hk',
+  image: hkImage,
+  imageAlt: 'Hollow Knight artwork',
+  title: 'Hollow Knight',
+  description: 'A mysterious and atmospheric exploration game',
+  genre: 'Action / Exploration',
+}
+
+export const zmmCardFeatured = {
+  slug: 'zmm',
+  image: zmmImage,
+  imageAlt: 'Zelda: Majora\'s Mask artwork',
+  title: 'Zelda: Majora\'s Mask',
+  description: 'A unique and immersive adventure in the Zelda series',
+  genre: 'Action / Exploration',
 }

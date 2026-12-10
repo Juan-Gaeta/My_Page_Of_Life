@@ -4,7 +4,7 @@ import PageSection from '../components/PageSection/PageSection'
 import GameCard from '../components/GameCard/GameCard'
 import FeaturedGame from '../components/FeaturedGame/FeaturedGame'
 import GameCollection from '../components/GameCollection/GameCollection'
-import { games, bloodborneFeatured, highOnLifeCard, minecraftFeatured } from '../data/games/gamesData'
+import { games, bloodborneFeatured, highOnLifeCard, minecraftFeatured, gtaViCardFeatured, hkCardFeatured, zmmCardFeatured } from '../data/games/gamesData'
 
 function GamesPage() {
   const location = useLocation()
@@ -38,6 +38,9 @@ function GamesPage() {
             <GameCard {...highOnLifeCard} />
             <FeaturedGame {...bloodborneFeatured} />
             <FeaturedGame {...minecraftFeatured} />
+            <FeaturedGame {...gtaViCardFeatured} />
+            <FeaturedGame {...hkCardFeatured} />
+            <FeaturedGame {...zmmCardFeatured} />
           </div>
           <GameCollection games={games} />
         </div>

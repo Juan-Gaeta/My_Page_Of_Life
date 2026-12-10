@@ -2,6 +2,9 @@ import highOnLifeImage from '../../assets/FC-HighOnLife.svg'
 import bloodborneImage from '../../assets/FC-Bloodborne.svg'
 import minecraftImage from '../../assets/FC-Minecraft.svg'
 import gamesLogo from '../../assets/logo_juegos.svg'
+import gtaVIImage from '../../assets/FC-GTAVI.webp'
+import hkImage from '../../assets/FC-HK.webp'
+import zmmImage from '../../assets/FC-ZMM.webp'
 
 // These sample reviews preview the layout; replace them with your own stories.
 export const gameDetails = [
@@ -15,6 +18,7 @@ export const gameDetails = [
     tags: ['Humor absurdo', 'Mundos extraños', 'Acción'],
     lead: 'Hay juegos a los que entras por la acción y te quedas porque nunca sabes qué locura viene después. Esta sería mi pequeña bitácora de ese viaje.',
     quote: 'A veces el mejor plan es dejarte llevar por lo absurdo.',
+    imagePosition: 'center 5%',
     sections: [
       {
         title: 'La primera impresión',
@@ -41,6 +45,7 @@ export const gameDetails = [
     favoriteNote: 'Aquí puedes contar por qué Bloodborne merece un lugar especial en tu colección: un combate, su atmósfera o un recuerdo que todavía te acompaña.',
     lead: 'Una ciudad que inquieta antes de dar el primer paso. Esta reseña de ejemplo deja espacio para contar cómo se transforma el miedo en curiosidad y, poco a poco, en ganas de seguir.',
     quote: 'Ese instante en el que dejas de huir y decides intentarlo una vez más.',
+    imagePosition: 'center 5%',
     sections: [
       {
         title: 'Una ciudad que se queda contigo',
@@ -83,16 +88,16 @@ export const gameDetails = [
     ],
   },
   {
-    slug: 'hollow-knight',
+    slug: 'hk',
     title: 'Hollow Knight',
-    image: gamesLogo,
+    image: hkImage,
     imageAlt: 'Ilustración general de videojuegos',
-    imageKind: 'placeholder',
     genre: 'Acción / Exploración',
     accent: 'lilac',
     tags: ['Descubrimiento', 'Misterio', 'Atmósfera'],
     lead: 'Un camino desconocido, un sonido lejano y la curiosidad de saber qué hay al otro lado. Esta sería una reseña sobre perderse y disfrutar el descubrimiento.',
     quote: 'Perder el camino también puede ser una forma de encontrar algo especial.',
+    imagePosition: 'center 30%',
     sections: [
       {
         title: 'Dejarse llevar por la curiosidad',
@@ -109,11 +114,10 @@ export const gameDetails = [
     ],
   },
   {
-    slug: 'the-legend-of-zelda',
-    title: 'The Legend of Zelda',
-    image: gamesLogo,
-    imageAlt: 'Ilustración general de videojuegos',
-    imageKind: 'placeholder',
+    slug: 'zmm',
+    title: 'Zelda: Majora\'s Mask',
+    image: zmmImage,
+    imageAlt: 'Ilustración de Zelda: Majora\'s Mask',
     genre: 'Acción / Aventura',
     accent: 'mint',
     tags: ['Aventura', 'Descubrimiento', 'Ingenio'],
@@ -131,6 +135,24 @@ export const gameDetails = [
       {
         title: 'Lo que hace especial el viaje',
         text: 'Para cerrar, contaría qué me dejó esa entrega y qué tipo de jugador podría disfrutarla. Una opinión con espacio para lo que funcionó y para lo que yo habría cambiado.',
+      },
+    ],
+  },
+  {
+    slug: 'gta-vi',
+    title: 'Grand Theft Auto VI',
+    image: gtaVIImage,
+    imageAlt: 'Placeholder image for GTA VI',
+    genre: 'Action / Adventure',
+    accent: 'peach',
+    tags: ['Open world', 'Adventure'],
+    lead: 'I want to know the history but i dont want to finish the game, so ill just do the opcional quests and explore',
+    quote: 'The biggest open world',
+    imagePosition: 'center 5%',
+    sections: [
+      {
+        title: 'Knowing what create Rockstar Games this years',
+        text: 'Ill keep investigating the game',
       },
     ],
   },

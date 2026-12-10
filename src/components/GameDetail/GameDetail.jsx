@@ -6,7 +6,7 @@ function GameDetail({ game, titleId = 'game-detail-title' }) {
   return (
     <article className={`game-detail game-detail--${game.accent}`} aria-labelledby={titleId}>
       <header className={`game-detail-hero${game.imageKind === 'placeholder' ? ' game-detail-hero--placeholder' : ''}`}>
-        <img className="game-detail-image" src={game.image} alt={game.imageAlt} />
+        <img className="game-detail-image" src={game.image} alt={game.imageAlt} style={{ objectPosition: game.imagePosition || 'center' }}/>
         <div className="game-detail-hero-shade" />
         <div className="game-detail-hero-copy">
           <p className="game-detail-eyebrow">

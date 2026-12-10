@@ -1,7 +1,7 @@
 import './FeaturedGame.css'
 import GameDetailLink from '../GameDetailLink/GameDetailLink'
 
-function FeaturedGame({ slug, image, imageAlt, title, description, genre }) {
+function FeaturedGame({ slug, image, imageAlt, title, description, genre, imagePosition = 'center' }) {
   return (
     <article className="featured-game">
       <div className="featured-game-copy">
@@ -21,7 +21,7 @@ function FeaturedGame({ slug, image, imageAlt, title, description, genre }) {
           Ver detalle <span aria-hidden="true">↗</span>
         </GameDetailLink>
       </div>
-      <img src={image} alt={imageAlt} />
+      <img src={image} alt={imageAlt} style={{ objectPosition: imagePosition }}/>
     </article>
   )
 }
