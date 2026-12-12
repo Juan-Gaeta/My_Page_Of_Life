@@ -4,6 +4,8 @@ import PageSection from '../components/PageSection/PageSection'
 import GameCard from '../components/GameCard/GameCard'
 import FeaturedGame from '../components/FeaturedGame/FeaturedGame'
 import GameCollection from '../components/GameCollection/GameCollection'
+import SagaCard from '../components/SagaCard/SagaCard'
+import { sagas } from '../data/games/sagasData'
 import { games, bloodborneFeatured, highOnLifeCard, minecraftFeatured, gtaViCardFeatured, hkCardFeatured, zmmCardFeatured } from '../data/games/gamesData'
 
 function GamesPage() {
@@ -35,6 +37,7 @@ function GamesPage() {
           </p>
 
           <div className="game-ideas-grid">
+            <SagaCard saga= {sagas[0]} />
             <GameCard {...highOnLifeCard} />
             <FeaturedGame {...bloodborneFeatured} />
             <FeaturedGame {...minecraftFeatured} />

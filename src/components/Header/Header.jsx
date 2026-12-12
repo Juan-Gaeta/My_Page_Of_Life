@@ -1,4 +1,5 @@
 import './Header.css'
+import siteLogo from '../../assets/logo_c.webp'
 import { NavLink } from 'react-router-dom'
 
 const navItems = [
@@ -11,7 +12,7 @@ function Header() {
   return (
     <header className="site-header">
       <NavLink className="site-brand" to="/" aria-label="Go to home">
-        S
+        <img src={siteLogo} alt="" />
       </NavLink>
 
       <nav className="site-nav" aria-label="Primary navigation">

@@ -31,6 +31,13 @@
   font-weight: 800;
 }
 
+.site-brand img {
+  display: block;
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
 .site-nav {
   display: flex;
   align-items: center;

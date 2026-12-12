@@ -17,6 +17,20 @@
   content: '';
 }
 
+.saga-card {
+  grid-column: 1 / -1;
+}
+
+.saga-card .featured-game-copy {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.saga-card .featured-game-copy h3,
+.saga-card .featured-game-copy > p:not(.featured-game-kicker) {
+  max-width: none;
+}
+
 .featured-game-copy {
   position: relative;
   z-index: 2;
