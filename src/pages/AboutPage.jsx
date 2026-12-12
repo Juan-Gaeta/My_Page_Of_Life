@@ -4,12 +4,12 @@ function AboutPage() {
   return (
     <main className="home">
       <PageSection
-        id="sobre-mi"
-        title="Sobre mi"
-        subtitle="Un poco de quien soy y que me gusta."
+        id="about-me"
+        title="About Me"
+        subtitle="A little about who I am and what I like."
       >
         <p>
-          Me gusta aprender desarrollo web, jugar videojuegos y construir cosas con React.
+          I enjoy learning web development, playing video games, and building things with React.
         </p>
       </PageSection>
     </main>

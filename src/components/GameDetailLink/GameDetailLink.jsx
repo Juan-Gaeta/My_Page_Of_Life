@@ -2,7 +2,7 @@ import { Link, useNavigate } from 'react-router-dom'
 
 function GameDetailLink({ slug, source, className, label, children }) {
   const navigate = useNavigate()
-  const detailPath = `/videojuegos/${slug}`
+  const detailPath = `/games/${slug}`
 
   function handleClick(event) {
     if (

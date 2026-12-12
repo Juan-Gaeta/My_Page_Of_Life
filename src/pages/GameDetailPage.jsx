@@ -23,22 +23,22 @@ function GameDetailPage() {
     <main className="home game-detail-page" ref={mainRef} tabIndex={-1} aria-labelledby="game-page-title">
       <div className="game-detail-page-inner">
         <div className="game-detail-page-navigation">
-          <Link to="/videojuegos" state={returnState}>
-            <span aria-hidden="true">←</span> Volver a videojuegos
+          <Link to="/games" state={returnState}>
+            <span aria-hidden="true">←</span> Back to games
           </Link>
-          <span>Mi biblioteca</span>
+          <span>My library</span>
         </div>
         {selectedGame ? (
           <GameDetail game={selectedGame} titleId="game-page-title" />
         ) : (
           <section className="game-detail-page-empty">
-            <p>Esta historia todavía no está en la colección</p>
-            <h1 id="game-page-title">Juego no encontrado</h1>
-            <p>Vuelve a la biblioteca y elige uno de los juegos disponibles.</p>
+            <p>This story isn't in the collection yet.</p>
+            <h1 id="game-page-title">Game not found</h1>
+            <p>Return to the library and choose one of the available games.</p>
           </section>
         )}
-        <Link className="game-detail-page-back" to="/videojuegos" state={returnState}>
-          <span aria-hidden="true">←</span> Seguir explorando mi colección
+        <Link className="game-detail-page-back" to="/games" state={returnState}>
+          <span aria-hidden="true">←</span> Keep exploring my collection
         </Link>
       </div>
     </main>

@@ -1,7 +1,7 @@
-import gamesLogo from '../../assets/logo_juegos.svg'
-import bloodborneImage from '../../assets/FC-Bloodborne.svg'
-import minecraftImage from '../../assets/FC-Minecraft.svg'
-import highOnLifeimage from '../../assets/FC-HighOnLife.svg'
+import gamesLogo from '../../assets/logo_games.webp'
+import bloodborneImage from '../../assets/FC-Bloodborne.webp'
+import minecraftImage from '../../assets/FC-Minecraft.webp'
+import highOnLifeimage from '../../assets/FC-HighOnLife.webp'
 import gtaVIImage from '../../assets/FC-GTAVI.webp'
 import hkImage from '../../assets/FC-HK.webp'
 import zmmImage from '../../assets/FC-ZMM.webp'
@@ -10,26 +10,26 @@ export const games = [
   {
     slug: 'hk',
     title: 'Hollow Knight',
-    detail: 'Exploracion y misterio',
+    detail: 'Exploration and mystery',
     accent: 'lilac',
     image: hkImage,
-    imageAlt: 'Ilustracion de Hollow Knight',
+    imageAlt: 'Hollow Knight artwork',
   },
   {
     slug: 'zmm',
     title: 'Zelda: Majora\'s Mask',
-    detail: 'Aventuras que inspiran',
+    detail: 'Adventures that inspire',
     accent: 'mint',
     image: zmmImage,
-    imageAlt: 'Ilustracion de Zelda: Majora\'s Mask',
+    imageAlt: 'Zelda: Majora\'s Mask artwork',
   },
   {
     slug: 'minecraft',
     title: 'Minecraft',
-    detail: 'Crear sin limites',
+    detail: 'Create without limits',
     accent: 'peach',
-    image: gamesLogo,
-    imageAlt: 'Ilustracion de Minecraft',
+    image: minecraftImage,
+    imageAlt: 'Minecraft artwork',
   },
   {
     slug: 'gta-vi',
@@ -44,27 +44,27 @@ export const games = [
 export const highOnLifeCard = {
   slug: 'high-on-life',
   image: highOnLifeimage,
-  imageAlt: 'Ilustracion de High On Life',
+  imageAlt: 'High On Life artwork',
   title: 'High on Life',
-  description: 'Buen juego bien fumao pero ta chido.',
+  description: 'A great game—completely wild, but a lot of fun.',
 }
 
 export const bloodborneFeatured = {
   slug: 'bloodborne',
   image: bloodborneImage,
-  imageAlt: 'Ilustracion destacada de Bloodborne',
+  imageAlt: 'Featured Bloodborne artwork',
   title: 'Bloodborne',
-  description: 'La variante destacada puede explicar con mas espacio por que este juego es especial para ti.',
-  genre: 'Accion / RPG',
+  description: 'The featured card gives you more room to explain why this game is special to you.',
+  genre: 'Action / RPG',
 }
 
 export const minecraftFeatured = {
   slug: 'minecraft',
   image: minecraftImage,
-  imageAlt: 'Ilustracion de obra magna en Minecraft',
+  imageAlt: 'Minecraft artwork',
   title: 'Minecraft',
-  description: 'Uno de mis juegos favoritos y de la infancia tantos buenos momentos en un solo juego...',
-  genre: 'Sandbox / Aventura',
+  description: 'One of my favorite childhood games, filled with so many great memories...',
+  genre: 'Sandbox / Adventure',
 }
 
 export const gtaViCardFeatured = {

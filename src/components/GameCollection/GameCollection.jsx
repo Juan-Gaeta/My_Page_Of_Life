@@ -3,13 +3,13 @@ import GameDetailLink from '../GameDetailLink/GameDetailLink'
 
 function GameCollection({ games }) {
   return (
-    <article className="game-collection" id="coleccion">
+    <article className="game-collection" id="collection">
       <div className="game-collection-heading">
         <div>
-          <p className="game-collection-kicker">Coleccion</p>
-          <h3>Una biblioteca personal</h3>
+          <p className="game-collection-kicker">Collection</p>
+          <h3>A personal library</h3>
         </div>
-        <span className="game-collection-count">{games.length} juegos</span>
+        <span className="game-collection-count">{games.length} games</span>
       </div>
       <div className="game-list">
         {games.map((game, index) => (
@@ -18,7 +18,7 @@ function GameCollection({ games }) {
             key={game.slug}
             slug={game.slug}
             source="collection"
-            label={`Ver detalle de ${game.title}`}
+            label={`View details for ${game.title}`}
           >
             <span className="game-list-number">0{index + 1}</span>
             <span className="game-list-icon"><img src={game.image} alt={game.imageAlt} /></span>

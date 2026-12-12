@@ -8,11 +8,11 @@ function GameCard({ slug, image, imageAlt, title, description }) {
         <img src={image} alt={imageAlt} />
       </div>
       <div className="game-card-body">
-        <p className="game-card-kicker">Card de juego</p>
+        <p className="game-card-kicker">Game card</p>
         <h3>{title}</h3>
         <p>{description}</p>
-        <GameDetailLink slug={slug} source="card" label={`Ver detalle de ${title}`}>
-          Ver detalle <span aria-hidden="true">↗</span>
+        <GameDetailLink slug={slug} source="card" label={`View details for ${title}`}>
+          View details <span aria-hidden="true">↗</span>
         </GameDetailLink>
       </div>
     </article>

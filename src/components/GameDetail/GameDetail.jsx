@@ -11,11 +11,11 @@ function GameDetail({ game, titleId = 'game-detail-title' }) {
         <div className="game-detail-hero-copy">
           <p className="game-detail-eyebrow">
             <span className="game-detail-dot" aria-hidden="true" />
-            Mi colección / Reseña de ejemplo
+            My collection / Sample review
           </p>
           <h1 className="game-detail-title" id={titleId}>{game.title}</h1>
           <p className="game-detail-genre">{game.genre}</p>
-          <div className="game-detail-tags" aria-label="Temas de la reseña">
+          <div className="game-detail-tags" aria-label="Review topics">
             {game.tags.map((tag) => <span key={tag}>{tag}</span>)}
           </div>
         </div>
@@ -23,7 +23,7 @@ function GameDetail({ game, titleId = 'game-detail-title' }) {
 
       <div className="game-detail-content">
         <div className="game-detail-story">
-          <p className="game-detail-sample-note">Texto de muestra para imaginar tu reseña.</p>
+          <p className="game-detail-sample-note">Sample text to help you imagine your review.</p>
           <p className="game-detail-lead">{game.lead}</p>
           <blockquote className="game-detail-quote">
             <span aria-hidden="true">“</span>
@@ -43,24 +43,24 @@ function GameDetail({ game, titleId = 'game-detail-title' }) {
           </div>
         </div>
 
-        <aside className="game-detail-aside" aria-label="Acerca de esta reseña">
+        <aside className="game-detail-aside" aria-label="About this review">
           <div className="game-detail-outline">
-            <p className="game-detail-aside-label">Dentro de esta historia</p>
+            <p className="game-detail-aside-label">Inside this story</p>
             <ol>
               {game.sections.map((section) => <li key={section.title}>{section.title}</li>)}
             </ol>
           </div>
           <div className={`game-detail-personal-note${game.favoriteNote ? ' game-detail-personal-note--favorite' : ''}`}>
             <span className="game-detail-note-symbol" aria-hidden="true">{game.favoriteNote ? '✦' : '↗'}</span>
-            <p className="game-detail-aside-label">{game.favoriteNote ? 'Un lugar especial' : 'Tu historia, a tu manera'}</p>
-            <p>{game.favoriteNote || 'Aquí caben tus recuerdos, capturas y opiniones. Puedes darle a cada juego tanto espacio como quieras.'}</p>
+            <p className="game-detail-aside-label">{game.favoriteNote ? 'A special place' : 'Your story, your way'}</p>
+            <p>{game.favoriteNote || 'Your memories, screenshots, and opinions belong here. Give each game as much space as you like.'}</p>
           </div>
         </aside>
       </div>
 
       <footer className="game-detail-footer">
         <span aria-hidden="true">✦</span>
-        Una colección de juegos. Un montón de historias por contar.
+        A collection of games. So many stories to tell.
       </footer>
     </article>
   )

@@ -24,14 +24,14 @@ function GamesPage() {
   return (
     <main className="home">
       <PageSection
-        id="videojuegos"
-        title="Videojuegos"
-        subtitle="Mis sagas y videojuegos favoritos."
+        id="games"
+        title="Games"
+        subtitle="My favorite series and video games."
       >
         <div className="game-ideas">
           <p className="game-ideas-intro">
-            Cada juego tiene una historia. Abre su página para explorar
-            reseñas, recuerdos y lo que lo hace especial.
+            Every game has a story. Open its page to explore reviews, memories,
+            and what makes it special.
           </p>
 
           <div className="game-ideas-grid">

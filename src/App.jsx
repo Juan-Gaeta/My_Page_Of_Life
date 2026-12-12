@@ -13,9 +13,9 @@ function App() {
 
       <Routes>
         <Route path="/" element={<HomePage />} />
-        <Route path="/sobre-mi" element={<AboutPage />} />
-        <Route path="/videojuegos" element={<GamesPage />} />
-        <Route path="/videojuegos/:slug" element={<GameDetailPage />} />
+        <Route path="/about-me" element={<AboutPage />} />
+        <Route path="/games" element={<GamesPage />} />
+        <Route path="/games/:slug" element={<GameDetailPage />} />
       </Routes>
 
       <Footer author="Carlos" year={2026}/>

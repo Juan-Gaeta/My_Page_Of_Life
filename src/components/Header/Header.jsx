@@ -2,19 +2,19 @@ import './Header.css'
 import { NavLink } from 'react-router-dom'
 
 const navItems = [
-  { to: '/', label: 'Inicio' },
-  { to: '/sobre-mi', label: 'Sobre mi' },
-  { to: '/videojuegos', label: 'Videojuegos' },
+  { to: '/', label: 'Home' },
+  { to: '/about-me', label: 'About Me' },
+  { to: '/games', label: 'Games' },
 ]
 
 function Header() {
   return (
     <header className="site-header">
-      <NavLink className="site-brand" to="/" aria-label="Ir al inicio">
+      <NavLink className="site-brand" to="/" aria-label="Go to home">
         S
       </NavLink>
 
-      <nav className="site-nav" aria-label="Navegacion principal">
+      <nav className="site-nav" aria-label="Primary navigation">
         {navItems.map((item) => (
           <NavLink key={item.to} to={item.to}>
             {item.label}
