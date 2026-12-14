@@ -2,4 +2,6 @@
     text-align: center;
     padding: 24px;
     background: linear-gradient(110deg, #260b11, #171214 48%, #260b11);
+    border-top: 1px solid rgba(239, 35, 60, 0.55);
+    box-shadow: 0 -5px 22px rgba(239, 35, 60, 0.18);
 }
