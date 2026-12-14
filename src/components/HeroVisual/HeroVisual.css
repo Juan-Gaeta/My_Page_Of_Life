@@ -13,10 +13,10 @@
   place-items: center;
   padding: clamp(16px, 2.5vw, 40px);
   overflow: hidden;
-  border: 1px solid rgba(247, 247, 242, 0.18);
+  border: 1px solid rgba(239, 35, 60, 0.32);
   border-radius: 8px;
-  background: rgba(247, 247, 242, 0.06);
-  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.32);
+  background: rgba(239, 35, 60, 0.07);
+  box-shadow: 0 24px 70px rgba(76, 8, 19, 0.32);
 }
 
 .hero-visual-image {

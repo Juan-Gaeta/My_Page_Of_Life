@@ -1,18 +1,18 @@
 .game-detail {
-  --game-detail-accent: #7dd3fc;
+  --game-detail-accent: var(--color-accent);
   container-name: game-review;
   container-type: inline-size;
   min-width: 0;
   color: #f7f7f2;
-  background: #191b20;
+  background: var(--color-page-surface);
 }
 
 .game-detail--lilac {
-  --game-detail-accent: #c2aff0;
+  --game-detail-accent: var(--color-accent-hover);
 }
 
 .game-detail--mint {
-  --game-detail-accent: #b4e7cc;
+  --game-detail-accent: var(--color-accent-deep);
 }
 
 .game-detail-hero {
@@ -22,7 +22,7 @@
   min-height: clamp(360px, 32vw, 620px);
   overflow: hidden;
   isolation: isolate;
-  background: #26323b;
+  background: #351016;
 }
 
 .game-detail-image,
@@ -42,12 +42,12 @@
 
 .game-detail-hero-shade {
   z-index: -1;
-  background: linear-gradient(0deg, #191b20 1%, rgb(15 20 27 / 68%) 45%, rgb(15 20 27 / 9%) 100%),
-    linear-gradient(90deg, rgb(10 17 24 / 50%), transparent 80%);
+  background: linear-gradient(0deg, #171214 1%, rgb(15 10 12 / 68%) 45%, rgb(15 10 12 / 9%) 100%),
+    linear-gradient(90deg, rgb(21 7 10 / 50%), transparent 80%);
 }
 
 .game-detail-hero--placeholder {
-  background: radial-gradient(ellipse at 75% 20%, #49566f, transparent 70%), #272c3a;
+  background: radial-gradient(ellipse at 75% 20%, #7d1b2a, transparent 70%), #241114;
 }
 
 .game-detail-hero--placeholder .game-detail-image {
@@ -251,9 +251,9 @@
 
 .game-detail-personal-note {
   padding: 22px 20px;
-  border: 1px solid rgb(194 175 240 / 15%);
+  border: 1px solid rgb(239 35 60 / 18%);
   border-radius: 9px;
-  background: linear-gradient(145deg, rgb(194 175 240 / 7%), rgb(125 211 252 / 3%));
+  background: linear-gradient(145deg, rgb(239 35 60 / 9%), rgb(168 16 35 / 4%));
 }
 
 .game-detail-personal-note--favorite {

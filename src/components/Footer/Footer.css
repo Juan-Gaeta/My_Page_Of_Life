@@ -1,5 +1,5 @@
 .site-footer {
     text-align: center;
     padding: 24px;
-    background-color: #242424;
+    background: linear-gradient(110deg, #260b11, #171214 48%, #260b11);
 }

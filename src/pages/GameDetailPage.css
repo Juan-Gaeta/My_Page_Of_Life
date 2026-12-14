@@ -23,13 +23,13 @@
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  color: #7dd3fc;
+  color: var(--color-accent);
   font-size: 0.9rem;
   font-weight: 650;
 }
 
 .game-detail-page-navigation a:hover,
-.game-detail-page-back:hover { color: #d3efff; }
+.game-detail-page-back:hover { color: var(--color-accent-hover); }
 
 .game-detail-page-navigation > span {
   color: #929aa3;
@@ -42,7 +42,7 @@
   padding: 48px 24px;
   border: 1px solid rgba(247, 247, 242, 0.12);
   border-radius: 12px;
-  background: #191b1f;
+  background: var(--color-page-surface);
 }
 
 .game-detail-page-empty p { color: #bcbcb8; }

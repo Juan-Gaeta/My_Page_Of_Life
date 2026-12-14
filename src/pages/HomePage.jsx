@@ -1,6 +1,4 @@
 import TypewriterText from '../components/TypewriterText/TypewriterText'
-import HeroVisual from '../components/HeroVisual/HeroVisual'
-import profilePhoto from '../assets/profile_photo.webp'
 
 function HomePage() {
   return (
@@ -14,12 +12,6 @@ function HomePage() {
               I'm learning React while building my personal website.
             </p>
           </div>
-
-          <HeroVisual
-            image={profilePhoto}
-            alt="Profile photo of Carlos"
-            caption="My personal space"
-          />
         </div>
       </section>
     </main>

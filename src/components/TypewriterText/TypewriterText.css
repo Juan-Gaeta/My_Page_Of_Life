@@ -9,7 +9,7 @@
 .typewriter-cursor {
   display: inline-block;
   margin-left: 0.08em;
-  color: #7dd3fc;
+  color: var(--color-accent);
   animation: blink 0.8s steps(2, start) infinite;
 }
 
