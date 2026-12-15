@@ -39,6 +39,22 @@ export const games = [
     image: gtaVIImage,
     imageAlt: 'General illustration of Grand Theft Auto VI',
   },
+    {
+    slug: 'high-on-life',
+    title: 'High on Life',
+    detail: 'A wild adventure full of humor',
+    accent: 'mint',
+    image: highOnLifeimage,
+    imageAlt: 'High on Life artwork',
+  },
+  {
+    slug: 'bloodborne',
+    title: 'Bloodborne',
+    detail: 'A hunt through the streets of Yharnam',
+    accent: 'lilac',
+    image: bloodborneImage,
+    imageAlt: 'Bloodborne artwork',
+  },
 ]
 
 export const highOnLifeCard = {
@@ -93,3 +109,19 @@ export const zmmCardFeatured = {
   description: 'A unique and immersive adventure in the Zelda series',
   genre: 'Action / Exploration',
 }
+
+export const recommendedGames = [
+  bloodborneFeatured,
+  minecraftFeatured,
+  gtaViCardFeatured,
+  hkCardFeatured,
+  zmmCardFeatured,
+]
+
+export const playedGames = [
+  highOnLifeCard,
+  minecraftFeatured,
+  gtaViCardFeatured,
+  hkCardFeatured,
+  zmmCardFeatured,
+]

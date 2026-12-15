@@ -1,0 +1,137 @@
+.saga-detail-back {
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: 18px;
+  color: var(--color-accent);
+  font-weight: 750;
+}
+
+.saga-detail-back:hover,
+.saga-detail-back:focus-visible {
+  color: var(--color-accent-hover);
+}
+
+.saga-detail-cover {
+  position: relative;
+  min-height: clamp(220px, 34vw, 420px);
+  overflow: hidden;
+  border: 1px solid rgba(239, 35, 60, 0.36);
+  border-radius: 14px;
+  background: #171114;
+}
+
+.saga-detail-cover::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(10, 8, 10, 0.5), transparent 80%);
+  content: '';
+}
+
+.saga-detail-cover img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.saga-detail-cover-label {
+  position: absolute;
+  z-index: 1;
+  right: 18px;
+  bottom: 18px;
+  padding: 9px 13px;
+  border: 1px solid rgba(247, 247, 242, 0.22);
+  border-radius: 999px;
+  background: rgba(11, 9, 10, 0.75);
+  color: #f7f7f2;
+  font-size: 0.85rem;
+  font-weight: 750;
+}
+
+.saga-detail-games {
+  margin-top: 36px;
+}
+
+.saga-detail-games-heading > p {
+  margin: 0 0 8px;
+  color: var(--color-accent);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.saga-detail-games-heading h3 {
+  margin: 0;
+  color: #f7f7f2;
+  font-size: 1.6rem;
+}
+
+.saga-detail-game-list {
+  display: grid;
+  gap: 10px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.saga-detail-game {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid rgba(247, 247, 242, 0.12);
+  border-radius: 10px;
+  background: rgba(247, 247, 242, 0.045);
+}
+
+.saga-detail-game-number {
+  color: var(--color-accent);
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+.saga-detail-game-copy h4 {
+  margin: 0;
+  color: #f7f7f2;
+  font-size: 1.05rem;
+}
+
+.saga-detail-game-copy p {
+  margin: 5px 0 0;
+  color: #a8a8a4;
+  font-size: 0.9rem;
+}
+
+.saga-detail-game-link,
+.saga-detail-coming-soon {
+  color: #f7f7f2;
+  font-size: 0.9rem;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.saga-detail-game-link:hover,
+.saga-detail-game-link:focus-visible {
+  color: var(--color-accent-hover);
+}
+
+.saga-detail-coming-soon {
+  color: #a8a8a4;
+  font-weight: 500;
+}
+
+@media (max-width: 640px) {
+  .saga-detail-game {
+    grid-template-columns: 30px minmax(0, 1fr);
+    gap: 10px;
+    padding: 13px;
+  }
+
+  .saga-detail-game-link,
+  .saga-detail-coming-soon {
+    grid-column: 2;
+  }
+}
