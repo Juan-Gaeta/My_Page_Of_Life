@@ -99,7 +99,7 @@ body {
 
 .games-featured-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
   gap: 18px;
   margin-bottom: 28px;
 }
@@ -243,6 +243,26 @@ body {
 .saga-directory-list {
   display: grid;
   gap: 12px;
+}
+
+#recommended > .featured-game {
+  min-height: 412px;
+}
+
+.games-saga-preview-list .saga-card {
+  min-height: 200px;
+}
+
+.games-saga-preview-list .saga-card .featured-game-copy {
+  padding: 16px;
+}
+
+.games-saga-preview-list .saga-card .featured-game-copy > p:not(.featured-game-kicker) {
+  display: none;
+}
+
+.games-saga-preview-list .saga-card .featured-game-link {
+  padding-top: 12px;
 }
 
 .game-collection-banner {

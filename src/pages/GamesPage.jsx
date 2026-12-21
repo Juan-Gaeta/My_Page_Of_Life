@@ -76,7 +76,7 @@ function GamesPage() {
               </Link>
             </div>
             <div className="game-ideas-grid">
-              {playedGames.map((game) => (
+              {playedGames.slice(0, 6).map((game) => (
                 <GameCard key={game.slug} {...game} />
               ))}
             </div>

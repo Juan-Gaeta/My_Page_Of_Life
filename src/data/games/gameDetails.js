@@ -4,6 +4,13 @@ import minecraftImage from '../../assets/FC-Minecraft.webp'
 import gtaVIImage from '../../assets/FC-GTAVI.webp'
 import hkImage from '../../assets/FC-HK.webp'
 import zmmImage from '../../assets/FC-ZMM.webp'
+import haloOneImage from '../../assets/FC - halo 1.webp'
+import haloInfiniteImage from '../../assets/FC- Halo infinite.webp'
+import needForSpeedPaybackImage from '../../assets/FC- need for speed payback.webp'
+import poppyPlaytimeImage from '../../assets/FC- Poppy playtime.webp'
+import subnauticaImage from '../../assets/FC- Subnautica.webp'
+import blasphemousImage from '../../assets/FC-Blasphemous.webp'
+import { games } from './gamesData'
 
 // These sample reviews preview the layout; replace them with your own stories.
 export const gameDetails = [
@@ -155,8 +162,159 @@ export const gameDetails = [
       },
     ],
   },
+  {
+    slug: 'halo-combat-evolved',
+    title: 'Halo: Combat Evolved',
+    image: haloOneImage,
+    imageAlt: 'Halo: Combat Evolved artwork',
+    genre: 'Sci-fi shooter',
+    accent: 'cyan',
+    tags: ['Master Chief', 'Ring world', 'Campaign'],
+    lead: 'A mission on a mysterious ring world becomes a fight for survival. This page can hold the moments that made the journey memorable.',
+    quote: 'A strange new world can turn a mission into an adventure.',
+    sections: [
+      {
+        title: 'First look at the ring',
+        text: 'Write about arriving on the ring and which places or discoveries caught your attention first.',
+      },
+      {
+        title: 'The journey with Master Chief',
+        text: 'Add a favorite mission, encounter, or moment from the campaign here.',
+      },
+    ],
+  },
+  {
+    slug: 'halo-infinite',
+    title: 'Halo Infinite',
+    image: haloInfiniteImage,
+    imageAlt: 'Halo Infinite artwork',
+    genre: 'Sci-fi shooter',
+    accent: 'cyan',
+    tags: ['Master Chief', 'Zeta Halo', 'Campaign'],
+    lead: 'Master Chief returns to a vast ring world. Use this page to remember the places you explored and the parts of the story that stood out.',
+    quote: 'There is always another part of the ring to explore.',
+    sections: [
+      {
+        title: 'Exploring Zeta Halo',
+        text: 'Describe the places, missions, or small discoveries you enjoyed most on the ring.',
+      },
+      {
+        title: 'A new chapter',
+        text: 'Share what you thought of this chapter in Master Chief’s story and what you want to remember.',
+      },
+    ],
+  },
+  {
+    slug: 'need-for-speed-payback',
+    title: 'Need for Speed Payback',
+    image: needForSpeedPaybackImage,
+    imageAlt: 'Need for Speed Payback artwork',
+    genre: 'Action / Racing',
+    accent: 'peach',
+    tags: ['Street racing', 'Car customization', 'Fortune Valley'],
+    lead: 'Race through Fortune Valley, customize your cars, and take on high-stakes driving missions.',
+    quote: 'Every road can become part of the next race.',
+    sections: [
+      {
+        title: 'Building the right ride',
+        text: 'Write about a car you customized and what made it your favorite for a race or mission.',
+      },
+      {
+        title: 'Races and chases',
+        text: 'Save a memorable race, chase, or story moment from your time in Fortune Valley.',
+      },
+    ],
+  },
+  {
+    slug: 'poppy-playtime',
+    title: 'Poppy Playtime',
+    image: poppyPlaytimeImage,
+    imageAlt: 'Poppy Playtime artwork',
+    genre: 'Survival horror / Puzzle',
+    accent: 'lilac',
+    tags: ['Toy factory', 'Puzzles', 'Horror'],
+    lead: 'Explore the abandoned Playtime Co. factory, solve puzzles, and uncover what happened there.',
+    quote: 'The toys make this factory feel anything but empty.',
+    sections: [
+      {
+        title: 'Inside the factory',
+        text: 'Describe the rooms, toys, or clues that made the factory memorable for you.',
+      },
+      {
+        title: 'Puzzles and surprises',
+        text: 'Write about a puzzle or moment that surprised you during your visit.',
+      },
+    ],
+  },
+  {
+    slug: 'subnautica',
+    title: 'Subnautica',
+    image: subnauticaImage,
+    imageAlt: 'Subnautica artwork',
+    genre: 'Survival / Exploration',
+    accent: 'cyan',
+    tags: ['Ocean', 'Exploration', 'Survival'],
+    lead: 'Explore an alien ocean, gather resources, and build the tools you need to survive.',
+    quote: 'Every dive can reveal something new below the surface.',
+    sections: [
+      {
+        title: 'The first dive',
+        text: 'Remember the first place you explored underwater and what you found there.',
+      },
+      {
+        title: 'Making a home in the ocean',
+        text: 'Write about a useful tool, vehicle, or base that helped you explore farther.',
+      },
+    ],
+  },
+  {
+    slug: 'blasphemous',
+    title: 'Blasphemous',
+    image: blasphemousImage,
+    imageAlt: 'Blasphemous artwork',
+    genre: 'Action / Platformer',
+    accent: 'lilac',
+    tags: ['Cvstodia', 'Exploration', 'Combat'],
+    lead: 'Travel through Cvstodia, explore its connected regions, and face the challenges hidden in its dark world.',
+    quote: 'A difficult path can still be worth exploring.',
+    sections: [
+      {
+        title: 'A world with a story',
+        text: 'Write about a place, character, or detail that made Cvstodia feel memorable.',
+      },
+      {
+        title: 'Learning each fight',
+        text: 'Remember a challenging encounter and what helped you get through it.',
+      },
+    ],
+  },
 ]
 
 export function getGameDetail(slug) {
-  return gameDetails.find((game) => game.slug === slug)
+  const savedDetail = gameDetails.find((game) => game.slug === slug)
+  if (savedDetail) return savedDetail
+
+  const listedGame = games.find((game) => game.slug === slug)
+  if (!listedGame) return undefined
+
+  const description = listedGame.description || listedGame.detail
+
+  return {
+    ...listedGame,
+    genre: listedGame.genre || 'Game in my collection',
+    accent: listedGame.accent || 'cyan',
+    tags: ['My collection', 'Game memories'],
+    lead: description,
+    quote: 'Every game has a story worth remembering.',
+    sections: [
+      {
+        title: 'What I enjoy about it',
+        text: description,
+      },
+      {
+        title: 'A moment to remember',
+        text: `This is a place to add a favorite moment from ${listedGame.title}.`,
+      },
+    ],
+  }
 }

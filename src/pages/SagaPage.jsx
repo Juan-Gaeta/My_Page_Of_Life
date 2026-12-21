@@ -37,7 +37,9 @@ function SagaPage() {
 
         <div className="saga-detail-cover">
           <img src={saga.image} alt={saga.imageAlt} />
-          <div className="saga-detail-cover-label">A story across {saga.games.length} games</div>
+          <div className="saga-detail-cover-label">
+            A story across {saga.games.length} {saga.games.length === 1 ? 'game' : 'games'}
+          </div>
         </div>
 
         <section className="saga-detail-games" aria-labelledby="saga-games-heading">
