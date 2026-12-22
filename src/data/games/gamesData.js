@@ -30,6 +30,20 @@ import deadIslandImage from '../../assets/FC- Dead island.webp'
 import dyingLightImage from '../../assets/FC- Cying light.webp'
 import bloonsTD6Image from '../../assets/FC- Bloons td 6.webp'
 import jumpKingImage from '../../assets/FC - Jump King.webp'
+import beyondTwoSoulsImage from '../../assets/FC- Beyond_ Two Souls.webp'
+import callOfDutyBlackOpsTwoImage from '../../assets/FC- call of duty black ops 2.webp'
+import darkSoulsImage from '../../assets/FC- Dark Souls 1.webp'
+import darkSoulsTwoImage from '../../assets/FC- dark souls 2.webp'
+import darkSoulsThreeImage from '../../assets/FC- dark souls 3.webp'
+import detroitBecomeHumanImage from '../../assets/FC- detroit become human.webp'
+import eldenRingImage from '../../assets/FC- elden ring.webp'
+import gtaVImage from '../../assets/FC- gta v.webp'
+import haloTwoImage from '../../assets/FC- halo 2.webp'
+import haloThreeImage from '../../assets/FC- halo 3.webp'
+import itTakesTwoImage from '../../assets/FC- it takes two.webp'
+import mafiaTwoImage from '../../assets/FC- mafia 2.webp'
+import metro2033Image from '../../assets/FC- metro 2033.webp'
+import metroLastLightImage from '../../assets/FC- metro last light.webp'
 
 const haloCombatEvolvedGame = {
   slug: 'halo-combat-evolved',
@@ -284,6 +298,149 @@ const additionalGames = [
   },
 ]
 
+const latestGames = [
+  {
+    slug: 'beyond-two-souls',
+    title: 'Beyond: Two Souls',
+    detail: 'A supernatural story shaped by your choices',
+    description: 'Follow Jodie and the mysterious entity connected to her through a cinematic, choice-driven story.',
+    genre: 'Adventure / Interactive drama',
+    accent: 'lilac',
+    image: beyondTwoSoulsImage,
+    imageAlt: 'Beyond: Two Souls artwork',
+  },
+  {
+    slug: 'call-of-duty-black-ops-2',
+    title: 'Call of Duty: Black Ops II',
+    detail: 'A future-facing military shooter with branching choices',
+    description: 'Take on missions across two time periods in a shooter where some choices can change the story.',
+    genre: 'Action / Shooter',
+    accent: 'peach',
+    image: callOfDutyBlackOpsTwoImage,
+    imageAlt: 'Call of Duty: Black Ops II artwork',
+  },
+  {
+    slug: 'dark-souls',
+    title: 'Dark Souls',
+    detail: 'A challenging journey through a fallen kingdom',
+    description: 'Explore Lordran, face tough enemies, and uncover the history of a world in decline.',
+    genre: 'Action / RPG',
+    accent: 'lilac',
+    image: darkSoulsImage,
+    imageAlt: 'Dark Souls artwork',
+  },
+  {
+    slug: 'dark-souls-2',
+    title: 'Dark Souls II',
+    detail: 'A difficult quest through the kingdom of Drangleic',
+    description: 'Travel through Drangleic, meet its inhabitants, and search for a way to break a curse.',
+    genre: 'Action / RPG',
+    accent: 'lilac',
+    image: darkSoulsTwoImage,
+    imageAlt: 'Dark Souls II artwork',
+  },
+  {
+    slug: 'dark-souls-3',
+    title: 'Dark Souls III',
+    detail: 'A dangerous search for the Lords of Cinder',
+    description: 'Explore a fading world and face powerful enemies on a journey tied to the First Flame.',
+    genre: 'Action / RPG',
+    accent: 'lilac',
+    image: darkSoulsThreeImage,
+    imageAlt: 'Dark Souls III artwork',
+  },
+  {
+    slug: 'detroit-become-human',
+    title: 'Detroit: Become Human',
+    detail: 'A choice-driven story about androids and humanity',
+    description: 'Guide three androids through a branching story where decisions shape what happens next.',
+    genre: 'Adventure / Interactive drama',
+    accent: 'cyan',
+    image: detroitBecomeHumanImage,
+    imageAlt: 'Detroit: Become Human artwork',
+  },
+  {
+    slug: 'elden-ring',
+    title: 'Elden Ring',
+    detail: 'Explore the Lands Between and seek the Elden Ring',
+    description: 'Explore the Lands Between, discover its secrets, and face the challenges on the path to the Elden Ring.',
+    genre: 'Action / RPG',
+    accent: 'mint',
+    image: eldenRingImage,
+    imageAlt: 'Elden Ring artwork',
+  },
+  {
+    slug: 'gta-v',
+    title: 'Grand Theft Auto V',
+    detail: 'Three characters and one sprawling city',
+    description: 'Follow Michael, Franklin, and Trevor through a crime story set in Los Santos.',
+    genre: 'Action / Adventure',
+    accent: 'peach',
+    image: gtaVImage,
+    imageAlt: 'Grand Theft Auto V artwork',
+  },
+  {
+    slug: 'halo-2',
+    title: 'Halo 2',
+    detail: 'Continue the fight as Master Chief and the Arbiter',
+    description: 'Continue the conflict between humanity and the Covenant across two connected campaigns.',
+    genre: 'Sci-fi shooter',
+    accent: 'cyan',
+    image: haloTwoImage,
+    imageAlt: 'Halo 2 artwork',
+  },
+  {
+    slug: 'halo-3',
+    title: 'Halo 3',
+    detail: 'Finish the fight against the Covenant',
+    description: 'Join Master Chief for the conclusion of the original Halo trilogy.',
+    genre: 'Sci-fi shooter',
+    accent: 'cyan',
+    image: haloThreeImage,
+    imageAlt: 'Halo 3 artwork',
+  },
+  {
+    slug: 'it-takes-two',
+    title: 'It Takes Two',
+    detail: 'A co-op adventure built for two players',
+    description: 'Work together through playful challenges in a story about a couple learning to cooperate.',
+    genre: 'Co-op / Adventure',
+    accent: 'peach',
+    image: itTakesTwoImage,
+    imageAlt: 'It Takes Two artwork',
+  },
+  {
+    slug: 'mafia-2',
+    title: 'Mafia II',
+    detail: 'A crime story set in the city of Empire Bay',
+    description: 'Follow Vito Scaletta as he tries to build a life in the world of organized crime.',
+    genre: 'Action / Adventure',
+    accent: 'peach',
+    image: mafiaTwoImage,
+    imageAlt: 'Mafia II artwork',
+  },
+  {
+    slug: 'metro-2033',
+    title: 'Metro 2033',
+    detail: 'Survive in the tunnels beneath a ruined Moscow',
+    description: 'Travel through the metro tunnels and face dangers in a post-apocalyptic Moscow.',
+    genre: 'Action / Survival horror',
+    accent: 'cyan',
+    image: metro2033Image,
+    imageAlt: 'Metro 2033 artwork',
+  },
+  {
+    slug: 'metro-last-light',
+    title: 'Metro: Last Light',
+    detail: 'Continue the struggle for survival beneath Moscow',
+    description: 'Return to the Moscow metro and continue Artyom’s story among its rival groups and dangers.',
+    genre: 'Action / Survival horror',
+    accent: 'cyan',
+    image: metroLastLightImage,
+    imageAlt: 'Metro: Last Light artwork',
+  },
+]
+
 export const games = [
   {
     slug: 'hk',
@@ -340,6 +497,7 @@ export const games = [
   subnauticaGame,
   blasphemousGame,
   ...additionalGames,
+  ...latestGames,
 ]
 
 export const highOnLifeCard = {
@@ -401,6 +559,7 @@ export const recommendedGames = [
   gtaViCardFeatured,
   hkCardFeatured,
   zmmCardFeatured,
+  ...latestGames,
 ]
 
 export const playedGames = [
@@ -412,4 +571,5 @@ export const playedGames = [
   subnauticaGame,
   blasphemousGame,
   ...additionalGames,
+  ...latestGames,
 ]

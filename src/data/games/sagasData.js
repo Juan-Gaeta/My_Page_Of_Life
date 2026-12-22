@@ -4,6 +4,10 @@ import needForSpeedSagaImage from '../../assets/FC- need for speed payback.webp'
 import poppyPlaytimeSagaImage from '../../assets/FC- Poppy playtime.webp'
 import subnauticaSagaImage from '../../assets/FC- Subnautica.webp'
 import blasphemousSagaImage from '../../assets/FC-Blasphemous.webp'
+import callOfDutySagaImage from '../../assets/FC- call of duty black ops 2.webp'
+import darkSoulsSagaImage from '../../assets/FC- dark souls 3.webp'
+import gtaSagaImage from '../../assets/FC- gta v.webp'
+import metroSagaImage from '../../assets/FC- metro last light.webp'
 
 export const sagas = [
     {
@@ -25,7 +29,43 @@ export const sagas = [
         imageAlt: 'Halo Infinite artwork',
         games: [
             {title: 'Halo: Combat Evolved', slug: 'halo-combat-evolved'},
+            {title: 'Halo 2', slug: 'halo-2'},
+            {title: 'Halo 3', slug: 'halo-3'},
             {title: 'Halo Infinite', slug: 'halo-infinite'},
+        ],
+    },
+    {
+        slug: 'call-of-duty',
+        title: 'Call of Duty Saga',
+        intro: 'Follow the Black Ops story through tense missions, shifting alliances, and conflicts across different time periods.',
+        image: callOfDutySagaImage,
+        imageAlt: 'Call of Duty: Black Ops II artwork',
+        games: [
+            {title: 'Call of Duty: Black Ops II', slug: 'call-of-duty-black-ops-2'},
+        ],
+    },
+    {
+        slug: 'dark-souls',
+        title: 'Dark Souls Saga',
+        intro: 'Explore challenging worlds, uncover their histories, and face difficult enemies across Dark Souls and Elden Ring.',
+        image: darkSoulsSagaImage,
+        imageAlt: 'Dark Souls III artwork',
+        games: [
+            {title: 'Dark Souls', slug: 'dark-souls'},
+            {title: 'Dark Souls II', slug: 'dark-souls-2'},
+            {title: 'Dark Souls III', slug: 'dark-souls-3'},
+            {title: 'Elden Ring', slug: 'elden-ring'},
+        ],
+    },
+    {
+        slug: 'gta',
+        title: 'Grand Theft Auto Saga',
+        intro: 'Explore open-world crime stories, memorable characters, and cities full of opportunities and trouble.',
+        image: gtaSagaImage,
+        imageAlt: 'Grand Theft Auto V artwork',
+        games: [
+            {title: 'Grand Theft Auto V', slug: 'gta-v'},
+            {title: 'Grand Theft Auto VI', slug: 'gta-vi'},
         ],
     },
     {
@@ -66,6 +106,17 @@ export const sagas = [
         imageAlt: 'Blasphemous artwork',
         games: [
             {title: 'Blasphemous', slug: 'blasphemous'},
+        ],
+    },
+    {
+        slug: 'metro',
+        title: 'Metro Saga',
+        intro: 'Survive the dangers of a post-apocalyptic Moscow, from the tunnels beneath the city to the world above.',
+        image: metroSagaImage,
+        imageAlt: 'Metro: Last Light artwork',
+        games: [
+            {title: 'Metro 2033', slug: 'metro-2033'},
+            {title: 'Metro: Last Light', slug: 'metro-last-light'},
         ],
     },
 ]
